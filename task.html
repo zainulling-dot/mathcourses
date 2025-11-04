@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Решение алгоритмической задачи</title>
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            max-width: 600px;
+            margin: 0;
+            padding: 20px;
+            text-align: left;
+        }
+        
+        h1 {
+            color: #333;
+        }
+        
+        label {
+            display: block;
+            margin-top: 10px;
+        }
+        
+        input[type="number"] {
+            width: 100%;
+            padding: 10px;
+            margin-top: 5px;
+            box-sizing: border-box;
+        }
+        
+        button {
+            padding: 10px 20px;
+            background-color: black;
+            color: white;
+            border: none;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+        
+        #result {
+            margin-top: 20px;
+            font-size: larger;
+            color: black;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            padding: 0;
+            margin: 0 0 20px 0;
+            flex-wrap: wrap;
+        }
+    </style>
+</head>
+
+<body>
+    <nav>
+        <ul>
+            <li><a href="index.html"><b>Главная</b></a></li>
+            <li><a href="catalog.html">Каталог</a></li>
+            <li><a href="order.html">Покупка курсов</a></li>
+            <li><a href="about.html">О наших онлайн-курсах</a></li>
+            <li><a href="https://profimatika.ru/" target="_blank">Внешний сайт</a></li>
+            <li><a href="passport.html">Паспорт</a></li>
+        </ul>
+    </nav>
+
+    <h1>Вычислим x!</h1>
+    <p>Формулировка задачи:<br>
+       Дано вещественное число A.<br>
+       Нужно вычислить x следующим образом:<br>
+       ● x = 0, если A больше 100;<br>
+       ● x = A, если A меньше 61;<br>
+       ● иначе x = A в четвёртой степени.</p>
+
+    <form onsubmit="event.preventDefault(); calculateX();">
+        <label for="aInput">Введите число A:</label>
+        <input type="number" id="aInput" step="any" required>
+        <button type="submit">Посчитать</button>
+        <div id="result"></div>
+    </form>
+
+    <script src="task.js"></script>
+</body>
+</html>
