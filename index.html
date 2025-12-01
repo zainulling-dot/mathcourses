@@ -1,43 +1,128 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ru">
 
 <head>
-  <meta charset="UTF-8">
-  <title>Курсы – Главная</title>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1" name="viewport">
+    <title>Главная страница</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <style>
+        .section-spacing {
+            margin-bottom: 3rem;
+            padding-bottom: 2rem;
+            border-bottom: 1px solid #dee2e6;
+        }
+        .section-title {
+            font-size: 1.5rem;
+            font-weight: bold;
+            margin-bottom: 1.5rem;
+        }
+        .nav-links {
+            margin-bottom: 2rem;
+        }
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
 </head>
 
 <body>
-  <nav>
-    <ul style="list-style:none; display:flex; align-items:center; gap:15px; padding:0; margin:0;">
 
-      <li><a href="index.html"><b>Главная</b></a></li>
-      <li><a href="catalog.html">Каталог</a></li>
-      <li><a href="order.html">Покупка курсов</a></li>
-      <li><a href="about.html">О наших онлайн-курсах</a></li>
-      <li><a href="https://profimatika.ru/" target="_blank">Внешний сайт</a></li>
-      <li><a href="passport.html">Паспорт</a></li>
-    </ul>
-  </nav>
-  <hr>
+    <div class="container">
 
-  <h1>Онлайн-курсы по высшей математике</h1>
-  <p>Здесь вы найдете курсы по различным разделам высшей математики. Навигация поможет перейти в каталог курсов, оформить заказ или узнасть историю создания.</p>
+        <header class="card card-header">
+            <div class="card-body">
+                <h3 class="card-title text-center">MathCourses<br>Онлайн-курсы по высшей математике</h3>
+            </div>
+        </header>
 
-  <h2>Перейти к разделам сайта</h2>
-  <ol>
-    <li><a href="catalog.html">Каталог</a></li>
-    <li><a href="order.html">Покупка курсов</a></li>
-    <li>
-      <a href="about.html">О наших онлайн-курсах</a>
-      <ol type="a">
-        <li><a href="about.html#history">История создания</a></li>
-        <li><a href="about.html#materials">Использование учебных материалов</a></li>
-        <li><a href="about.html#delivery">Быстрая консультация</a></li>
-      </ol>
-    </li>
-    <li><a href="https://profimatika.ru/" target="_blank">Внешний сайт</a></li>
-  </ol>
+        <div class="card">
+            <div class="card-body">
+                <ul class="nav nav-tabs">
+                    <li class="nav-item"> <a class="nav-link active" href="./index.html">Главная страница</a></li>
+                    <li class="nav-item"> <a class="nav-link" href="./catalog.html">Каталог</a></li>
+                    <li class="nav-item"> <a class="nav-link" href="./order.html">Покупка курсов</a></li>
+                </ul>
 
+            <div class="card-body"><!--начало уникального содержания-->
+                <h4 class='card-title text-center mb-4' id='top_of_page'>О наших онлайн-курсах</h4>
+                
+                <div class="nav-links">
+                    <a class="card-link me-3" href="#history">История создания</a>
+                    <a class="card-link me-3" href="#materials">Учебные материалы</a>
+                    <a class="card-link" href="#consultation">Быстрая консультация</a>
+                </div>
+
+                <div class="section-spacing">
+                    <h4 class="section-title"><a id="history">История создания</a></h4>
+                    <p class="card-text">Меня зовут Газинур, и я выпускник Высшей школы экономики Нижнего Новгорода, где получил специальность «Фундаментальная математика». Мой путь в мир математики начался давно, ещё в школьные годы, когда я впервые почувствовал магию формул и уравнений.</p>
+                    <p class="card-text">Каждый символ, каждая теорема открывали передо мной новые горизонты понимания мира вокруг. Я понимал, что эта наука особенная — она способна объяснить самые разные явления нашей жизни.</p>
+                    <p class="card-text">Во время учёбы в университете я окончательно убедился, насколько важно глубоко понимать основы математики. Но параллельно с увлечением самой наукой ко мне пришло осознание, что многие студенты сталкиваются с трудностями в освоении сложных тем, особенно тех, которые касаются анализа функций, линейной алгебры и теории вероятностей.</p>
+                    <p class="card-text">Часто проблема заключалась именно в отсутствии наглядных примеров и доступной подачи материала. Именно тогда зародилась идея поделиться своими знаниями с теми, кому это действительно интересно и полезно.</p>
+                    <p class="card-text">Первые шаги были робкими: небольшие лекции для друзей, помощь однокурсникам, проведение консультаций для школьников. Постепенно я понял, что хочу выйти за рамки личного общения и сделать знания доступными для большего количества людей.</p>
+                    <p class="card-text">Так появилась мысль создать собственные онлайн-курсы по высшей математике. Это решение далось непросто. Сначала пришлось научиться основам педагогики, разобраться в тонкостях разработки учебных материалов и методов подачи информации.</p>
+                    <p class="card-text">Однако поддержка близких и первые положительные отзывы учеников вдохновляли двигаться дальше. Сегодня мои курсы охватывают широкий спектр тем — от базовых понятий дифференциального исчисления до продвинутых курсов по функциональному анализу.</p>
+                    <p class="card-text">Особое внимание уделяю визуализации и применению абстрактных концепций на практике. Моя цель проста — сделать изучение математики увлекательным процессом, доступным каждому, кто хочет развиваться в этой области.</p>
+                    <p class="card-text">И хотя каждый новый учебный модуль требует много усилий и времени, я искренне верю, что благодаря моим курсам ребята смогут преодолеть трудности и почувствовать себя уверенно даже в самых сложных темах. Ведь математика — это не просто сухие цифры и формулы, это ключ к пониманию окружающего мира.</p>
+                    <p class="card-text">За 4 года работы мы обучили более 1000 студентов и получили множество положительных отзывов.</p>
+                    <a class="card-link" href="#">к началу страницы</a>
+                </div>
+
+                <div class="section-spacing">
+                    <h4 class="section-title"><a id="materials">Использование учебных материалов</a></h4>
+                    <p class="card-text"><strong>Дисциплина - "Математический анализ"</strong></p>
+                    <ul>
+                        <li>Е.В. Проскуряков. Сборник задач по курсу математического анализа.</li>
+                        <li>Л.Д. Кудрявцев. Краткий курс математического анализа.</li>
+                        <li>Дж. Фихтенгольц. Курс дифференциального и интегрального исчисления.</li>
+                        <li>Б.П. Демидович. Сборник задач и упражнений по математическому анализу.</li>
+                    </ul>
+                    
+                    <p class="card-text"><strong>Дисциплина - "Топология" и "Дифференциальная геометрия"</strong></p>
+                    <ul>
+                        <li>Алберт Хаусдорф. Теория множеств.</li>
+                        <li>Василий Арнольд. Топологические методы в гидродинамике.</li>
+                        <li>Сергей Новиков, Анатолий Тихомиров. Современные геометрические структуры и поля.</li>
+                        <li>Джон Ли. Introduction to Topological Manifolds.</li>
+                        <li>Мартин Шарнер. Algebraic Topology.</li>
+                    </ul>
+                    
+                    <p class="card-text">Выбор указанных книг обусловлен несколькими важными факторами, обеспечивающими высокий уровень качества образовательного процесса на нашем курсе.</p>
+                    <a class="card-link" href="#">к началу страницы</a>
+                </div>
+
+                <div class="section-spacing">
+                    <h4 class="section-title"><a id="consultation">Быстрая консультация</a></h4>
+                    <p class="card-text">Мы предоставляем быстрые консультации по всем вопросам, связанным с обучением. Среднее время ответа на вопросы - не более 2 часов в рабочее время.</p>
+                    <p class="card-text">Быстрая консультация на нашем курсе предназначена специально для оперативного разрешения возникающих вопросов и проблем, обеспечивая поддержку каждого студента в режиме реального времени.</p>
+                    <p class="card-text">Основной целью быстрых консультаций является устранение препятствий, мешающих успешному обучению, будь то непонимание отдельных определений, сложность конкретных задач или затруднения с решением тестовых заданий.</p>
+                    <a class="card-link" href="#">к началу страницы</a>
+                </div>
+            </div><!--окончание уникального содержания-->
+
+        </div>
+
+        <footer class="card card-footer">
+            <div class="card-body">
+                <p>MathCourses © 2024</p>
+            </div>
+        </footer>
+    </div>
+
+    <script crossorigin="anonymous" integrity="sha384-OERcA2EqjJCMA+/3y+gxIOqMEjwtxJY7qPCqsdltbNJuaOe923+mo//f6V8Qbsw3"
+        src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // Плавная прокрутка к началу страницы
+        document.querySelectorAll('a[href="#"]').forEach(link => {
+            link.addEventListener('click', function(e) {
+                e.preventDefault();
+                window.scrollTo({
+                    top: 0,
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
 </body>
-
 </html>
